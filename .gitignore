@@ -1,0 +1,39 @@
+# Зависимости
+node_modules/
+package-lock.json
+
+# Выходные файлы сборки
+dist/
+*.js
+*.js.map
+*.d.ts
+*.d.ts.map
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Логи
+*.log
+npm-debug.log*
+
+# Переменные окружения
+.env
+.env.local
+.env.*.local
+
+# Тестирование
+coverage/
+.nyc_output/
+
+# Временные файлы
+tmp/
+temp/
+
+# Выходные каталоги примеров
+output/
+test-output/

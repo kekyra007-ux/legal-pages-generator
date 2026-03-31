@@ -1,0 +1,56 @@
+{
+  "name": "legal-pages-generator",
+  "version": "1.0.0",
+  "description": "TypeScript утилита для генерации юридических документов (Политика конфиденциальности, Условия использования, GDPR, Политика cookies, Дисклеймер)",
+  "author": "kekyra007-ux",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/worker.js",
+  "types": "./dist/worker.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/worker.js",
+      "types": "./dist/worker.d.ts"
+    },
+    "./legal": {
+      "import": "./dist/legal.js",
+      "types": "./dist/legal.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "npm run build && npx tsx examples/basic.ts",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true});require('fs').rmSync('test-output',{recursive:true,force:true});require('fs').rmSync('output',{recursive:true,force:true});\""
+  },
+  "keywords": [
+    "legal",
+    "privacy-policy",
+    "terms-and-conditions",
+    "gdpr",
+    "cookie-policy",
+    "generator",
+    "typescript",
+    "utility"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kekyra007-ux/legal-pages-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kekyra007-ux/legal-pages-generator/issues"
+  },
+  "homepage": "https://github.com/kekyra007-ux/legal-pages-generator#readme",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.3.0"
+  }
+}
